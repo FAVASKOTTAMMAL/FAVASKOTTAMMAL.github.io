@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Favas Kottammal — DevOps Trainee</title>
+<meta name="claude:search" content="Portfolio website of Favas Kottammal, a DevOps trainee from Kerala, India. One scrolling page with hero, about, skills in colour-coded cards, work timeline, education, certification and five DevOps projects. Light theme with a dotted background, gradient headings and a terminal-style card; resembles a modern developer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Favas Kottammal — DevOps Trainee skilled in CI/CD, Docker, Kubernetes, Terraform, Ansible and AWS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F7F7F5;--ink:#17181C;--mut:#6B7280;--blue:#2563EB;--teal:#4AA39A;--line:#E4E4E0;
+--grad:linear-gradient(90deg,#2563EB,#4AA39A);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;color:var(--ink);font:400 18px/1.7 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+background:var(--bg);background-image:radial-gradient(#D5D6D9 1.3px,transparent 1.3px);background-size:30px 30px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:#fff}
+h1,h2,h3{font-family:Inter,"DM Sans",system-ui,sans-serif;margin:0;line-height:1.1;letter-spacing:-.02em}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(0,0,0,.04)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 30px Inter,sans-serif;text-decoration:none;color:var(--ink)}
+.logo i{color:var(--blue);font-style:normal}
+#mb{background:none;border:0;padding:10px;cursor:pointer}
+#mb span{display:block;width:28px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px}
+#menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px}
+#menu.open{display:block}
+#menu a{display:block;padding:10px 0;color:var(--ink);text-decoration:none;font-weight:500}
+@media(min-width:800px){#mb{display:none}#menu{display:flex;position:static;gap:26px;border:0;padding:0;background:none}#menu a{padding:0;color:var(--mut)}#menu a:hover{color:var(--blue)}}
+.hero{position:relative;padding:56px 0 72px;overflow:hidden}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1.5px solid #BFD2F8;background:#fff;color:var(--blue);border-radius:99px;padding:9px 22px;font-weight:500}
+.pill b{width:12px;height:12px;border-radius:50%;background:#34C27A}
+.hi{margin:34px 0 4px;color:var(--mut);font-size:22px}
+.hero h1{font-size:clamp(46px,10.5vw,96px);font-weight:800}
+.role{font:500 clamp(26px,5vw,38px)/1.2 "DM Sans",sans-serif;color:var(--blue);margin:22px 0}
+.sub{max-width:560px;color:var(--mut);font-size:21px;margin:0 0 30px}
+.sub b{color:var(--ink);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:15px 30px;border-radius:14px;font-weight:700;text-decoration:none;font-size:18px}
+.btn.p{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.28)}
+.btn.s{background:#fff;color:var(--ink);border:2px solid #E2E2DE}
+.btn:hover{filter:brightness(.95)}
+.icons{display:flex;gap:14px;margin-top:26px}
+.icons a{width:64px;height:64px;border-radius:16px;background:#fff;border:1.5px solid #E6E6E2;display:grid;place-items:center;color:var(--ink);box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.icons a:hover{color:var(--blue);border-color:var(--blue)}
+.icons svg{width:28px;height:28px}
+.shape{position:absolute;pointer-events:none;opacity:.55}
+.s1{width:90px;height:90px;right:6%;top:150px;background:linear-gradient(135deg,#B9C3CE,#8E9DAC);border-radius:10px;transform:rotate(18deg)}
+.s2{width:150px;height:150px;right:-30px;bottom:90px;background:radial-gradient(circle at 35% 30%,#E8EEF0,#9DB3B7);border-radius:50%}
+sec,section{display:block}
+section{padding:84px 0}
+.eye{display:flex;align-items:center;gap:22px;font:500 19px "JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:18px}
+.eye::before{content:"";width:72px;height:2px;background:var(--blue)}
+h2{font-size:clamp(40px,8vw,64px);font-weight:800;margin-bottom:22px}
+.lead{color:var(--mut);font-size:21px;max-width:620px;margin:0 0 44px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:30px}
+.who{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
+.av{width:120px;height:120px;border-radius:30px;background:linear-gradient(135deg,#2563EB,#4AA39A);color:#fff;font:800 44px Inter,sans-serif;display:grid;place-items:center;box-shadow:0 12px 26px rgba(37,99,235,.25)}
+.who h3{font-size:30px}.who p{margin:2px 0;color:var(--mut)}.who .r{color:var(--blue);font-size:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.stats div{background:#FAFAF8;border:1.5px solid var(--line);border-radius:22px;padding:20px 22px}
+.stats b{display:block;font:800 36px Inter,sans-serif}.stats span{color:var(--mut)}
+.term{margin-top:30px;border-radius:26px;overflow:hidden;border:1.5px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.tb{background:#EAE9E6;padding:18px 24px;display:flex;align-items:center;gap:10px;font:400 16px "JetBrains Mono",monospace;color:#555}
+.tb i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.tb span{margin-left:12px}
+.tc{background:#050711;color:#C9CBD6;padding:22px 26px;font:400 17px/1.9 "JetBrains Mono",monospace;overflow-x:auto}
+.tc em{color:#5B6070;font-style:normal}.tc .ok{color:#4ADE80}
+.about p{color:var(--mut);font-size:22px;line-height:1.85;margin:34px 0 22px}
+.vals{display:grid;gap:16px;margin-top:30px}
+.val{display:flex;gap:22px;background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:22px 26px}
+.val::before{content:"";width:6px;border-radius:4px;background:linear-gradient(#2563EB,#4AA39A);flex:none}
+.val h3{font-size:21px;font-weight:700;margin-bottom:4px;letter-spacing:0}.val p{margin:0;color:var(--mut);font-size:19px;line-height:1.55}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.sk article{border-radius:30px;padding:34px;border:1.5px solid}
+.sk .ic{font-size:44px;line-height:1;margin-bottom:24px}
+.sk h3{font-size:26px;margin-bottom:20px;letter-spacing:-.01em}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.tags li{background:rgba(255,255,255,.65);border:1.5px solid;border-radius:99px;padding:5px 18px;font-size:17px;font-weight:500}
+.c1{background:#F9EEE6;border-color:#F4D6B4;color:#C2570C}.c2{background:#E8EEFB;border-color:#B9CDF5;color:#2547C9}
+.c3{background:#EFE9F8;border-color:#DCCBF3;color:#7C3AED}.c4{background:#E3F1F6;border-color:#A8E3F0;color:#0E7490}
+.c5{background:#E8F3EC;border-color:#BDE8CB;color:#2F855A}.c6{background:#F7F1DC;border-color:#EDDF8E;color:#8A6A06}
+.c7{background:#F8E9E9;border-color:#F5C0C0;color:#C0392B}.c8{background:#EDEEF9;border-color:#C5CBF2;color:#4F46E5}
+.c1 h3,.c2 h3,.c3 h3,.c4 h3,.c5 h3,.c6 h3,.c7 h3,.c8 h3{color:var(--ink)}
+.tl{position:relative;padding-left:64px}
+.tl::before{content:"";position:absolute;left:18px;top:14px;bottom:0;width:2px;background:linear-gradient(#2563EB,#4AA39A)}
+.tl .dot{position:absolute;left:4px;top:24px;width:30px;height:30px;border-radius:50%;background:var(--blue);border:6px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.job{background:#E2EAFA;border:1.5px solid #CBD8F4;border-radius:30px;padding:34px;position:relative}
+.job h3{font-size:32px;margin-bottom:10px}
+.job .co{color:var(--mut);margin:0 0 16px}
+.chip{display:inline-block;border:1.5px solid #B9CDF5;background:#DCE6FA;color:var(--blue);border-radius:99px;padding:6px 20px;font-weight:500;margin-bottom:8px}
+.job ul{list-style:none;margin:22px 0 0;padding:0}
+.job li{position:relative;padding-left:40px;margin-bottom:16px;color:var(--mut);font-size:20px;line-height:1.6}
+.job li::before{content:"›";position:absolute;left:6px;top:-4px;color:var(--blue);font:700 30px/1.3 Inter,sans-serif}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.edu article{border-radius:30px;padding:34px;border:1.5px solid}
+.edu .ic{width:70px;height:70px;border-radius:20px;background:#fff;display:grid;place-items:center;font-size:32px;margin-bottom:24px;border:1.5px solid var(--line)}
+.edu h3{font-size:30px;margin-bottom:10px}.edu p{margin:2px 0;color:var(--ink)}.edu p.m{color:var(--mut)}
+.edu .chip{margin:18px 10px 0 0;background:#fff;border-color:var(--line);color:var(--mut)}
+.proj{border-radius:30px;border:1.5px solid var(--line);background:#fff;overflow:hidden;margin-bottom:28px;box-shadow:0 10px 30px rgba(30,50,90,.06)}
+.ph{padding:34px 34px 30px}
+.pt{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+.pt .e{font-size:48px;line-height:1}
+.num{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:6px 20px;font:400 18px "JetBrains Mono",monospace;color:var(--mut)}
+.ph h3{font-size:clamp(28px,5vw,36px);margin-bottom:14px}
+.ph p{margin:0;color:var(--mut);font-size:20px;line-height:1.65}
+.pb{padding:30px 34px 34px;border-top:1.5px solid var(--line)}
+.pb .tags{margin-bottom:28px}
+.pb .tags li{background:#fff}
+.pbtn{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:18px;border:2px solid #E2E2DE;color:var(--ink);text-decoration:none;font-weight:500;font-size:20px}
+.pbtn:hover{border-color:var(--blue);color:var(--blue)}
+.pbtn svg{width:24px;height:24px}
+.cta{background:#fff;border:1.5px solid var(--line);border-radius:34px;padding:44px 34px}
+.cta p{color:var(--mut);font-size:21px;max-width:560px;margin:0 0 30px}
+footer{text-align:center;color:var(--mut)}
+.sel{padding:26px 22px;margin-bottom:28px}
+.sl{font:500 17px "JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);padding:0 8px 18px;margin-bottom:12px;border-bottom:1.5px solid var(--line)}
+.sel button{display:flex;align-items:center;gap:18px;width:100%;text-align:left;background:none;border:1.5px solid transparent;border-radius:20px;padding:18px 18px;font:500 21px "DM Sans",sans-serif;color:var(--mut);cursor:pointer}
+.sel button span{font-size:28px}
+.sel button.on{background:#E3ECFC;border-color:#BFD2F8;color:var(--blue)}
+.dp{border-radius:30px;border:1.5px solid var(--line);background:#fff;overflow:hidden}
+.dph{padding:34px;border:0}.dph .e{font-size:48px;display:block;margin-bottom:14px}
+.dph h3{font-size:clamp(30px,6vw,40px);margin-bottom:22px;color:var(--ink)}
+.dpb{padding:12px 34px 36px}
+.dpb h4{font:700 25px Inter,sans-serif;margin:34px 0 18px;padding-bottom:16px;border-bottom:1.5px solid var(--line)}
+.dpb p{color:var(--mut);font-size:20px;margin:0}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#FAFAF8;border:1.5px dashed #D5D5D0;border-radius:22px;padding:22px}
+.flow b{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:6px 14px;font-weight:500;font-size:17px}
+.flow i{color:var(--blue);font-style:normal;font-weight:700}
+.feat{list-style:none;margin:0;padding:0}
+.feat li{display:flex;gap:16px;align-items:flex-start;color:var(--mut);font-size:20px;margin-bottom:14px}
+.feat u{flex:none;width:36px;height:36px;border-radius:50%;background:#E3ECFC;color:var(--blue);display:grid;place-items:center;font:700 16px Inter,sans-serif;text-decoration:none}
+.step{display:flex;gap:20px;align-items:center;background:#FAFAF8;border:1.5px solid var(--line);border-radius:22px;padding:20px 22px;margin-bottom:14px;color:var(--mut);font-size:20px}
+.step code{flex:none;background:#E3ECFC;color:var(--blue);border-radius:10px;padding:8px 14px;font:500 20px "JetBrains Mono",monospace}
+.ct{text-align:center}.ct .pill{margin-bottom:26px}
+.big{display:block;background:#fff;border:1.5px solid var(--line);border-radius:34px;padding:44px 24px;margin-top:22px;text-decoration:none;color:var(--ink)}
+.big .bi{display:grid;place-items:center;width:72px;height:72px;margin:0 auto 22px;border-radius:20px;color:var(--blue)}
+.big svg{width:40px;height:40px}
+.big b{display:block;font:800 30px Inter,sans-serif;letter-spacing:-.01em;margin-bottom:6px}
+.big span:last-child{color:var(--mut);font-size:20px;word-break:break-word}
+.big.em{background:var(--blue);border-color:var(--blue);color:#fff}
+.big.em .bi{background:rgba(255,255,255,.2);color:#fff}.big.em span:last-child{color:#DCE7FF}
+.big:hover{box-shadow:0 12px 28px rgba(37,99,235,.18)}
+footer{border-top:1.5px solid var(--line);padding:56px 24px 48px}
+.fl{font:800 40px Inter,sans-serif}.fl i{color:var(--blue);font-style:normal}
+footer p{margin:6px 0;font-size:20px}
+footer .icons a{width:56px;height:56px}
+/* glass buttons */
+.btn,.icons a,.pbtn,.sel button.on,.big{-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+.btn{position:relative;overflow:hidden;border:1.5px solid rgba(255,255,255,.7);transition:transform .25s,box-shadow .25s}
+.btn.p{background:rgba(37,99,235,.86);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 30px rgba(37,99,235,.32)}
+.btn.s{background:rgba(255,255,255,.5);color:var(--ink);border-color:rgba(37,99,235,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 24px rgba(30,50,90,.08)}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+.btn:hover,.pbtn:hover{transform:translateY(-3px);filter:none}
+.btn:active{transform:scale(.97)}
+.icons a{background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff,0 8px 22px rgba(30,50,90,.09);transition:transform .25s,color .25s,border-color .25s}
+.icons a:hover{transform:translateY(-4px) scale(1.06)}
+.pbtn{background:rgba(255,255,255,.55);border-color:rgba(37,99,235,.25);box-shadow:inset 0 1px 0 #fff;transition:transform .25s,border-color .25s,color .25s}
+.sel button{transition:background .25s}
+.sel button.on{background:rgba(37,99,235,.14)}
+.big{background:rgba(255,255,255,.6);transition:transform .3s,box-shadow .3s}
+.big:hover{transform:translateY(-6px)}
+.big.em{background:rgba(37,99,235,.88);border-color:rgba(255,255,255,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 34px rgba(37,99,235,.3)}
+/* hero glow + entrance */
+.hero .wrap{position:relative;z-index:1}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero::before{width:440px;height:440px;left:-140px;top:60px;background:radial-gradient(circle,rgba(37,99,235,.22),transparent 70%)}
+.hero::after{width:380px;height:380px;right:-120px;bottom:-40px;background:radial-gradient(circle,rgba(74,163,154,.24),transparent 70%)}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes sh{to{background-position:100% 0}}
+@keyframes f1{0%,100%{transform:rotate(18deg) translateY(0)}50%{transform:rotate(32deg) translateY(-20px)}}
+@keyframes f2{0%,100%{transform:translateY(0)}50%{transform:translateY(24px)}}
+.hero .wrap>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>:nth-child(2){animation-delay:.1s}.hero .wrap>:nth-child(3){animation-delay:.2s}.hero .wrap>:nth-child(4){animation-delay:.3s}
+.hero .wrap>:nth-child(5){animation-delay:.4s}.hero .wrap>:nth-child(6){animation-delay:.5s}.hero .wrap>:nth-child(7){animation-delay:.6s}
+.hero .g{background-size:200% 100%;animation:sh 5s ease-in-out infinite alternate}
+.s1{animation:f1 7s ease-in-out infinite}.s2{animation:f2 9s ease-in-out infinite}
+/* scroll reveal + progress */
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad);z-index:40}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.l{transform:translateX(-40px)}.rv.z{transform:scale(.94)}
+.rv.in{opacity:1;transform:none}
+.sk article,.edu article,.proj,.job,.card{transition:transform .3s,box-shadow .3s}
+.sk article:hover,.edu article:hover,.proj:hover,.job:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(30,50,90,.12)}
+@media(prefers-reduced-motion:reduce){.hero .wrap>*,.hero .g,.s1,.s2{animation:none}.btn::after{display:none}}
+@media(max-width:560px){section{padding:64px 0}.card,.job,.sk article,.edu article{padding:26px}.ph,.pb{padding-left:26px;padding-right:26px}.tl{padding-left:46px}.tl .dot{left:0}.tl::before{left:14px}.s1,.s2{opacity:.35}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top" aria-label="Favas Kottammal, top of page">FK<i>.</i></a>
+  <button id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <div id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#career">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#docs">Docs</a><a href="#contact">Contact</a>
+  </div>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="shape s1"></div><div class="shape s2"></div>
+<div class="wrap">
+  <span class="pill"><b></b>Available for opportunities</span>
+  <p class="hi">Hello, I’m</p>
+  <h1><span class="g">Favas</span> Kottammal</h1>
+  <p class="role">DevOps Trainee</p>
+  <p class="sub">Building automated, reliable deployment pipelines from <b>Kerala, India</b> 🇮🇳</p>
+  <div class="btns"><a class="btn p" href="#projects">View Projects ↓</a><a class="btn s" href="#contact">Contact me</a></div>
+  <div class="icons">
+    <a href="mailto:favaskottammal@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    <a href="https://linkedin.com/in/favaskottammal" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v11M4 4.5v.01M9 20v-6a4 4 0 0 1 8 0v6M9 9v11"/></svg></a>
+    <a href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+  </div>
+</div></div>
+
+<section id="about"><div class="wrap about">
+  <div class="eye">Who I am</div>
+  <h2>About <span class="g">Me</span></h2>
+  <div class="card">
+    <div class="who"><div class="av" aria-hidden="true">FK</div>
+      <div><h3>Favas Kottammal</h3><p class="r">DevOps Trainee</p><p>📍 Kozhikode, Kerala</p></div></div>
+    <div class="stats">
+      <div><b>5</b><span>DevOps projects</span></div>
+      <div><b>2026</b><span>B.Tech graduate</span></div>
+      <div><b>AWS</b><span>Cloud platform</span></div>
+      <div><b>K8s</b><span>Orchestration</span></div>
+    </div>
+  </div>
+  <div class="term" aria-hidden="true">
+    <div class="tb"><i style="background:#EC6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C554"></i><span>bash — favas@devops-lab</span></div>
+    <div class="tc">$ docker build -t taskflow:latest . <span class="ok">✓</span><br>$ trivy image taskflow:latest<br>$ kubectl get pods --all-namespaces<br><span class="ok">$ argocd app sync taskflow</span></div>
+  </div>
+  <p>I’m a DevOps trainee at Zoople Technologies with hands-on practice in CI/CD, Docker, Kubernetes, Terraform, Ansible, AWS and Linux. I like automating build and deployment workflows, managing cloud infrastructure and running containerized applications.</p>
+  <div class="vals">
+    <div class="val"><div><h3>Automate the repeat</h3><p>Builds, image pushes and deployments run from pipelines, not by hand.</p></div></div>
+    <div class="val"><div><h3>Check before shipping</h3><p>Images are scanned with Trivy and code is reviewed through Git workflows.</p></div></div>
+    <div class="val"><div><h3>Watch what runs</h3><p>Prometheus and Grafana dashboards show how servers and apps behave.</p></div></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="eye">Expertise</div>
+  <h2>Skills &amp; <span class="g">Tools</span></h2>
+  <p class="lead">Technologies I use to build, deploy and monitor applications.</p>
+  <div class="sk">
+    <article class="c1"><div class="ic">🐧</div><h3>Linux</h3><ul class="tags"><li>Ubuntu</li><li>SSH</li><li>File Permissions</li><li>Nginx</li><li>Shell Scripting</li></ul></article>
+    <article class="c2"><div class="ic">☁️</div><h3>Cloud (AWS)</h3><ul class="tags"><li>EC2</li><li>S3</li><li>IAM</li><li>VPC</li><li>Subnets</li><li>Gateways</li><li>Security Groups</li></ul></article>
+    <article class="c3"><div class="ic">⚙️</div><h3>CI/CD</h3><ul class="tags"><li>Jenkins</li><li>GitHub Actions</li><li>Maven</li><li>Argo CD</li></ul></article>
+    <article class="c4"><div class="ic">🐳</div><h3>Containers</h3><ul class="tags"><li>Docker</li><li>Docker Compose</li><li>Podman</li></ul></article>
+    <article class="c5"><div class="ic">☸️</div><h3>Kubernetes</h3><ul class="tags"><li>Deployments</li><li>Services</li><li>Ingress</li><li>ConfigMaps</li><li>Secrets</li><li>PV/PVC</li></ul></article>
+    <article class="c6"><div class="ic">📊</div><h3>Monitoring</h3><ul class="tags"><li>Prometheus</li><li>Grafana</li><li>ELK Stack</li></ul></article>
+    <article class="c7"><div class="ic">🏗️</div><h3>Infrastructure as Code</h3><ul class="tags"><li>Terraform</li><li>Ansible</li><li>YAML</li></ul></article>
+    <article class="c8"><div class="ic">🛡️</div><h3>DevSecOps</h3><ul class="tags"><li>SonarQube</li><li>Trivy</li><li>AWS Secrets Manager</li></ul></article>
+    <article class="c2"><div class="ic">🔀</div><h3>Version Control</h3><ul class="tags"><li>Git</li><li>GitHub</li></ul></article>
+  </div>
+</div></section>
+
+<section id="career"><div class="wrap">
+  <div class="eye">Career</div>
+  <h2>Work <span class="g">Experience</span></h2>
+  <div class="tl"><span class="dot"></span>
+    <div class="job">
+      <h3>DevOps Trainee</h3>
+      <p class="co">🏢 Zoople Technologies, Calicut, Kerala</p>
+      <span class="chip">2026 – Present</span>
+      <ul>
+        <li>Practising CI/CD automation with Jenkins, GitHub Actions, Git and Maven.</li>
+        <li>Working with Docker, Kubernetes and AWS for containerization and cloud deployments.</li>
+        <li>Practising infrastructure provisioning with Terraform and configuration management with Ansible.</li>
+        <li>Learning Linux administration, shell scripting, monitoring and DevSecOps.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="eye">Background</div>
+  <h2><span class="g">Education</span></h2>
+  <div class="edu">
+    <article class="c2"><div class="ic">🎓</div><h3>B.Tech Computer Science and Engineering</h3><p>M Dasan Institute of Technology</p><p class="m">APJ Abdul Kalam Technological University (KTU)</p><span class="chip">📅 2022 – 2026</span></article>
+    <article class="c5"><div class="ic">📚</div><h3>Higher Secondary Education</h3><p>CMR Higher Secondary School</p><p class="m">Chennamangallur, Calicut</p><span class="chip">📅 2019 – 2021</span></article>
+    <article class="c6"><div class="ic">🏅</div><h3>Python Development Workshop</h3><p>Certification</p><p class="m">5-day workshop</p></article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="eye">Portfolio</div>
+  <h2>Featured <span class="g">Projects</span></h2>
+  <p class="lead">DevOps projects covering pipelines, Kubernetes, GitOps and monitoring.</p>
+
+  <article class="proj"><div class="ph c2" style="border:0"><div class="pt"><span class="e">🚀</span><span class="num">#01</span></div>
+    <h3 style="color:var(--ink)">TaskFlow: End-to-End DevOps &amp; GitOps</h3>
+    <p>Jenkins pipeline that builds, scans and publishes Docker images, then deploys to an AWS EC2 Kubernetes cluster with Argo CD, monitored by Prometheus and Grafana, with HTTPS through Nginx and Certbot.</p></div>
+    <div class="pb c2" style="background:#fff;border-color:var(--line);color:#2547C9"><ul class="tags"><li>AWS</li><li>Jenkins</li><li>Docker</li><li>Kubernetes</li><li>Argo CD</li><li>Trivy</li><li>Prometheus</li><li>Grafana</li><li>Nginx</li></ul>
+    <a class="pbtn" href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub ↗</a></div></article>
+
+  <article class="proj"><div class="ph c5" style="border:0"><div class="pt"><span class="e">🛒</span><span class="num">#02</span></div>
+    <h3 style="color:var(--ink)">ShopLite: Kubernetes Deployment</h3>
+    <p>Multi-tier app with frontend, backend and MySQL on Kubernetes, using Deployments, Services, Ingress, ConfigMaps, Secrets, StatefulSets, PV and PVC.</p></div>
+    <div class="pb c5" style="background:#fff;border-color:var(--line);color:#2F855A"><ul class="tags"><li>Kubernetes</li><li>MySQL</li><li>Ingress</li><li>StatefulSets</li><li>PV/PVC</li></ul>
+    <a class="pbtn" href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+
+  <article class="proj"><div class="ph c1" style="border:0"><div class="pt"><span class="e">🔧</span><span class="num">#03</span></div>
+    <h3 style="color:var(--ink)">Automated CI/CD Pipeline with Jenkins</h3>
+    <p>Pipeline that builds Docker images, pushes them to Docker Hub and deploys remotely over SSH with Docker and Nginx across AWS EC2 servers.</p></div>
+    <div class="pb c1" style="background:#fff;border-color:var(--line);color:#C2570C"><ul class="tags"><li>AWS EC2</li><li>Jenkins</li><li>Docker</li><li>GitHub</li><li>Docker Hub</li><li>Nginx</li></ul>
+    <a class="pbtn" href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+
+  <article class="proj"><div class="ph c3" style="border:0"><div class="pt"><span class="e">📈</span><span class="num">#04</span></div>
+    <h3 style="color:var(--ink)">AWS Deployment &amp; Infrastructure Monitoring</h3>
+    <p>Dockerized web app on EC2 with Nginx and Node Exporter, plus Prometheus and Grafana on a separate EC2 instance for server performance dashboards.</p></div>
+    <div class="pb c3" style="background:#fff;border-color:var(--line);color:#7C3AED"><ul class="tags" style="margin:0"><li>AWS EC2</li><li>Docker</li><li>Nginx</li><li>Node Exporter</li><li>Prometheus</li><li>Grafana</li></ul></div></article>
+
+  <article class="proj"><div class="ph c4" style="border:0"><div class="pt"><span class="e">🛍️</span><span class="num">#05</span></div>
+    <h3 style="color:var(--ink)">DevShop: CI/CD Deployment</h3>
+    <p>Git and GitHub workflow with branches, pull requests and merging, plus automated deployment using Jenkins and GitHub Actions on AWS EC2 with Nginx.</p></div>
+    <div class="pb c4" style="background:#fff;border-color:var(--line);color:#0E7490"><ul class="tags"><li>Git</li><li>Jenkins</li><li>GitHub Actions</li><li>AWS EC2</li><li>Nginx</li></ul>
+    <a class="pbtn" href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+</div></section>
+
+<section id="docs"><div class="wrap">
+  <div class="eye">Docs</div>
+  <h2>Project <span class="g">Documentation</span></h2>
+  <div class="card sel" role="group" aria-label="Choose a project"><div class="sl">Projects</div><button type="button" data-i="0" class="on" aria-pressed="true"><span>🚀</span>TaskFlow</button><button type="button" data-i="1" aria-pressed="false"><span>🛒</span>ShopLite</button><button type="button" data-i="2" aria-pressed="false"><span>🔧</span>Jenkins CI/CD</button><button type="button" data-i="3" aria-pressed="false"><span>📈</span>AWS Monitoring</button><button type="button" data-i="4" aria-pressed="false"><span>🛍️</span>DevShop</button></div>
+  <article class="dp" id="dp0"><div class="dph c2"><span class="e">🚀</span><h3>TaskFlow: End-to-End DevOps &amp; GitOps</h3><ul class="tags"><li>AWS</li><li>Jenkins</li><li>Docker</li><li>Kubernetes</li><li>Argo CD</li><li>Trivy</li><li>Prometheus</li><li>Grafana</li><li>Nginx</li></ul></div>
+<div class="dpb"><h4>📖 Overview</h4><p>End-to-end DevOps and GitOps implementation. A Jenkins pipeline builds Docker images, scans them with Trivy and publishes them to Docker Hub. Argo CD then deploys the application to a Kubernetes cluster on AWS EC2, with Prometheus and Grafana for monitoring and HTTPS through Nginx and Certbot.</p>
+<h4>🧩 Architecture</h4><div class="flow"><b>GitHub</b><i>→</i><b>Jenkins</b><i>→</i><b>Trivy</b><i>→</i><b>Docker Hub</b><i>→</i><b>Argo CD</b><i>→</i><b>Kubernetes</b><i>→</i><b>Prometheus + Grafana</b></div>
+<h4>⭐ Key Features</h4><ol class="feat"><li><u>1</u>Automated Jenkins CI/CD pipeline</li><li><u>2</u>Security scanning of images with Trivy</li><li><u>3</u>GitOps deployment with Argo CD</li><li><u>4</u>Monitoring dashboards in Grafana</li><li><u>5</u>HTTPS with Nginx and Certbot</li></ol>
+<h4>⌨️ Setup &amp; Deployment</h4><div class="step"><code>01</code>Clone the repository</div><div class="step"><code>02</code>Follow the README for setup instructions</div></div></article><article class="dp" hidden id="dp1"><div class="dph c5"><span class="e">🛒</span><h3>ShopLite: Kubernetes Deployment</h3><ul class="tags"><li>Kubernetes</li><li>MySQL</li><li>Ingress</li><li>StatefulSets</li><li>PV/PVC</li></ul></div>
+<div class="dpb"><h4>📖 Overview</h4><p>A multi-tier application with a frontend, a backend and a MySQL database, deployed on Kubernetes.</p>
+<h4>🧩 Architecture</h4><div class="flow"><b>Ingress</b><i>→</i><b>Frontend</b><i>→</i><b>Backend</b><i>→</i><b>MySQL</b></div>
+<h4>⭐ Key Features</h4><ol class="feat"><li><u>1</u>Deployments and Services for each tier</li><li><u>2</u>Ingress routing</li><li><u>3</u>ConfigMaps and Secrets for configuration</li><li><u>4</u>StatefulSets with PV and PVC for persistent storage</li></ol>
+<h4>⌨️ Setup &amp; Deployment</h4><div class="step"><code>01</code>Clone the repository</div><div class="step"><code>02</code>Follow the README for setup instructions</div></div></article><article class="dp" hidden id="dp2"><div class="dph c1"><span class="e">🔧</span><h3>Automated CI/CD Pipeline with Jenkins</h3><ul class="tags"><li>AWS EC2</li><li>Jenkins</li><li>Docker</li><li>GitHub</li><li>Docker Hub</li><li>Nginx</li></ul></div>
+<div class="dpb"><h4>📖 Overview</h4><p>A Jenkins pipeline that builds Docker images, pushes them to Docker Hub and deploys the application to AWS EC2 servers.</p>
+<h4>🧩 Architecture</h4><div class="flow"><b>GitHub</b><i>→</i><b>Jenkins</b><i>→</i><b>Docker Hub</b><i>→</i><b>SSH</b><i>→</i><b>EC2 + Nginx</b></div>
+<h4>⭐ Key Features</h4><ol class="feat"><li><u>1</u>Docker image build in the pipeline</li><li><u>2</u>Push to Docker Hub</li><li><u>3</u>Remote deployment over SSH</li><li><u>4</u>Deployment across AWS EC2 servers with Docker and Nginx</li></ol>
+<h4>⌨️ Setup &amp; Deployment</h4><div class="step"><code>01</code>Clone the repository</div><div class="step"><code>02</code>Follow the README for setup instructions</div></div></article><article class="dp" hidden id="dp3"><div class="dph c3"><span class="e">📈</span><h3>AWS Deployment &amp; Infrastructure Monitoring</h3><ul class="tags"><li>AWS EC2</li><li>Docker</li><li>Nginx</li><li>Node Exporter</li><li>Prometheus</li><li>Grafana</li></ul></div>
+<div class="dpb"><h4>📖 Overview</h4><p>A Dockerized web application running on AWS EC2 with Nginx, monitored by Prometheus and Grafana running on a separate EC2 instance.</p>
+<h4>🧩 Architecture</h4><div class="flow"><b>Docker app + Nginx</b><i>→</i><b>Node Exporter</b><i>→</i><b>Prometheus</b><i>→</i><b>Grafana</b></div>
+<h4>⭐ Key Features</h4><ol class="feat"><li><u>1</u>Dockerized web app on EC2</li><li><u>2</u>Server metrics from Node Exporter</li><li><u>3</u>Separate monitoring instance</li><li><u>4</u>Grafana dashboards for server performance</li></ol>
+<h4>⌨️ Setup &amp; Deployment</h4><div class="step"><code>01</code>Clone the repository</div><div class="step"><code>02</code>Follow the README for setup instructions</div></div></article><article class="dp" hidden id="dp4"><div class="dph c4"><span class="e">🛍️</span><h3>DevShop: CI/CD Deployment</h3><ul class="tags"><li>Git</li><li>Jenkins</li><li>GitHub Actions</li><li>AWS EC2</li><li>Nginx</li></ul></div>
+<div class="dpb"><h4>📖 Overview</h4><p>A shop application used to practise source control and automated deployment on AWS EC2 with Nginx.</p>
+<h4>🧩 Architecture</h4><div class="flow"><b>GitHub</b><i>→</i><b>Jenkins / GitHub Actions</b><i>→</i><b>AWS EC2</b><i>→</i><b>Nginx</b></div>
+<h4>⭐ Key Features</h4><ol class="feat"><li><u>1</u>Branches, pull requests and merging with Git and GitHub</li><li><u>2</u>Automated deployment with Jenkins</li><li><u>3</u>Automated deployment with GitHub Actions</li><li><u>4</u>Hosting on AWS EC2 with Nginx</li></ol>
+<h4>⌨️ Setup &amp; Deployment</h4><div class="step"><code>01</code>Clone the repository</div><div class="step"><code>02</code>Follow the README for setup instructions</div></div></article>
+</div></section>
+<section id="contact"><div class="wrap ct">
+  <span class="pill">💬 Open to opportunities</span>
+  <h2>Let’s <span class="g">Connect</span></h2>
+  <p class="lead" style="margin-left:auto;margin-right:auto">Open to DevOps and cloud roles. Feel free to reach out!</p>
+  <a class="big em" href="mailto:favaskottammal@gmail.com"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><b>Email Me</b><span>favaskottammal@gmail.com</span></a>
+  <a class="big" href="https://linkedin.com/in/favaskottammal" target="_blank" rel="noopener"><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v11M4 4.5v.01M9 20v-6a4 4 0 0 1 8 0v6M9 9v11"/></svg></span><b>LinkedIn</b><span>Connect professionally</span></a>
+  <a class="big" href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener"><span class="bi"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></span><b>GitHub</b><span>See my code</span></a>
+</div></section>
+</main>
+<footer><div class="fl">FK<i>.</i></div><p>Built with <span style="color:#E8756F">❤</span> for automation</p><p>© 2026 Favas Kottammal</p>
+<div class="icons" style="justify-content:center"><a href="mailto:favaskottammal@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a href="https://linkedin.com/in/favaskottammal" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v11M4 4.5v.01M9 20v-6a4 4 0 0 1 8 0v6M9 9v11"/></svg></a><a href="https://github.com/FAVASKOTTAMMAL" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById("mb"),m=document.getElementById("menu");
+  b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false")});
+  m.addEventListener("click",function(e){if(e.target.tagName==="A"){m.classList.remove("open");b.setAttribute("aria-expanded","false")}});
+  var bs=document.querySelectorAll(".sel button");
+  bs.forEach(function(x){x.addEventListener("click",function(){
+    bs.forEach(function(y){y.classList.remove("on");y.setAttribute("aria-pressed","false")});
+    x.classList.add("on");x.setAttribute("aria-pressed","true");
+    document.querySelectorAll(".dp").forEach(function(p){p.hidden=true});
+    var t=document.getElementById("dp"+x.getAttribute("data-i"));t.hidden=false;
+    t.scrollIntoView({behavior:"smooth",block:"start"});
+  })});
+})();
+</script>
+<script>
+(function(){
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var bar=document.getElementById("bar"),s1=document.querySelector(".s1"),s2=document.querySelector(".s2"),tk=false;
+  function sc(){var y=window.pageYOffset,h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.transform="scaleX("+(h>0?y/h:0)+")";
+    if(y<900){s1.style.marginTop=y*.22+"px";s2.style.marginTop=(-y*.12)+"px"}tk=false}
+  window.addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(sc)}},{passive:true});sc();
+  if(!("IntersectionObserver" in window))return;
+  var els=[].slice.call(document.querySelectorAll(".eye,section h2,.lead,.card,.term,.about>p,.val,.sk article,.job,.edu article,.proj,.big,.sel,.stats div"));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add("in");io.unobserve(t);
+    setTimeout(function(){t.classList.remove("rv","in","l","z");t.style.transitionDelay=""},1500)})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  els.forEach(function(el){var p=el.parentNode;p._n=p._n||0;el.style.transitionDelay=Math.min(p._n++,5)*90+"ms";
+    el.classList.add("rv");if(el.matches(".val,.job"))el.classList.add("l");if(el.matches(".stats div,.big"))el.classList.add("z");io.observe(el)});
+})();
+</script>
+</body>
+</html>
